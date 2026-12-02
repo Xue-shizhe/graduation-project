@@ -1,0 +1,6 @@
+path: X:/pythonProject/Graduation project/data/smoke
+train: images/train
+val: images/val
+names:
+  0: red
+  1: blue

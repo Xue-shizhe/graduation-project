@@ -1,0 +1,7 @@
+# SKU-110K 数据集配置（单类检测，用于预训练）
+path: X:/pythonProject/Graduation project/datasets/SKU-110K
+train: train.txt
+val: val.txt
+test: test.txt
+names:
+  0: object

@@ -1,0 +1,39 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---- 虚拟环境 ----
+venv/
+.venv/
+env/
+
+# ---- 数据集（体积大，不入库）----
+datasets/
+
+# ---- 训练产物与权重 ----
+runs/
+weights/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tar.gz
+
+# ---- 临时/草稿（含上一会话遗留）----
+_tools/
+_work/
+_out/
+.dsh-office-*/
+*.log
+*.cache
+cells_dump.txt
+docx_format.txt
+
+# ---- IDE / 系统 ----
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
